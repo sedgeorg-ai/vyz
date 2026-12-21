@@ -1,0 +1,5 @@
+Blender 5.3.0
+Мешей: 15
+Материалов: 3 — Espresso, Hazelnut, Vanilla
+Анимированы: Ear pivot
+Кадры: 1–81, 24 кадр/с
